@@ -3,22 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gestionalo · Borrar cuenta / Esborrar compte</title>
-<style>body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.55 system-ui,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:1.5rem 1rem}
-.card{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1rem}
-h1{font-size:1.5rem;margin:0 0 .5rem}
-h2{font-size:1.1rem;margin:1.25rem 0 .25rem}
-p,li{color:#5B554D}
+<title>Gestionalo · Borrar tu cuenta</title>
+<link rel="icon" href="favicon.png">
+<style>*{box-sizing:border-box}
+body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.6 system-ui,sans-serif}
 a{color:#3D8424}
-nav{margin-bottom:1rem}
-footer{color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA;padding-top:.75rem}</style>
+header{background:#FFFFFF;border-bottom:1px solid #E6E1DA}
+.bar{max-width:64rem;margin:0 auto;padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:#1F1B16;font-weight:600}
+.brand img{border-radius:6px}
+.brand span{color:#5B554D;font-weight:400}
+.langs{display:flex;gap:.75rem}
+.langs [aria-current]{font-weight:600;color:#1F1B16}
+main{max-width:64rem;margin:0 auto;padding:2rem 1rem}
+.home{text-align:center;margin-bottom:2rem}
+.home p{color:#5B554D;max-width:42rem;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.card{display:block;background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem;text-decoration:none;color:#1F1B16}
+.card:hover{border-color:#3D8424}
+.card svg{color:#3D8424;display:block;margin-bottom:.5rem}
+.card strong{display:block}
+.card span{color:#5B554D;font-size:.9rem}
+.layout{display:grid;grid-template-columns:14rem 1fr;gap:2rem;align-items:start}
+.side{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem}
+.side .group{font-weight:600;font-size:.8rem;text-transform:uppercase;color:#5B554D;margin:.5rem .5rem .25rem}
+.side a{display:block;padding:.35rem .5rem;border-radius:8px;text-decoration:none;color:#1F1B16}
+.side a[aria-current]{background:#E6F2DF;color:#245214;font-weight:600}
+article{max-width:42rem;min-width:0}
+.crumbs{font-size:.875rem;color:#5B554D;margin-bottom:.5rem}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:1.75rem 0 .25rem}
+.updated{color:#5B554D;margin:0 0 1rem}
+.toc{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem 1rem;margin:1rem 0}
+.toc strong{display:block}
+.toc ol{margin:.25rem 0 0;padding-left:1.25rem}
+article p,article li{color:#5B554D}
+footer{max-width:64rem;margin:0 auto;padding:1rem;color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA}
+@media (max-width: 720px){.layout{grid-template-columns:1fr;gap:1rem}.side{order:2}}</style>
 </head>
 <body>
+<header>
+<div class="bar">
+<a class="brand" href="index.html"><img src="logo.png" alt="" width="28" height="28">Gestionalo <span>Centro de ayuda</span></a>
+<div class="langs">
+<span aria-current="true">Castellano</span>
+<a href="esborrar-compte.html" hreflang="ca" lang="ca">Català</a>
+</div>
+</div>
+</header>
 <main>
-<nav><a href="index.html">Soporte / Suport</a></nav>
-<div class="card">
-<h1>Gestionalo · Borrar tu cuenta</h1>
+<div class="layout">
+<nav class="side">
+<p class="group">Ayuda</p>
+<a href="contacto.html">Contactar</a>
+<a href="borrar-cuenta.html" aria-current="page">Borrar tu cuenta</a>
+<p class="group">Legal</p>
+<a href="privacidad.html">Política de privacidad</a>
+<a href="terminos.html">Términos de uso</a>
+<a href="aviso-legal.html">Aviso legal</a>
+</nav>
+<article>
+<div class="crumbs"><a href="index.html">Inicio</a> › Ayuda › Borrar tu cuenta</div>
+<h1>Borrar tu cuenta</h1>
+
+
 <p>Puedes pedir el borrado de dos maneras:</p>
 <ul><li>En la app: Perfil › Borrar cuenta.</li><li>Escribiendo desde cualquier sitio a <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a>, con tu nombre y tu empresa.</li></ul>
 <h2>Qué se borra</h2>
@@ -27,19 +75,9 @@ footer{color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA;padding-top:
 <ul><li>Los turnos y las solicitudes que escribiste siguen en la empresa, porque forman parte de su horario.</li><li>El registro de jornada (tus fichajes) se queda en la empresa: la ley la obliga a guardarlo 4 años.</li><li>Los reportes de problemas que enviaste (el mensaje, las fotos y el contacto) se conservan, desvinculados de tu cuenta, para resolverlos. Si quieres que los borremos, escribe al soporte.</li></ul>
 <h2>Si eres propietaria o propietario</h2>
 <p>Si eres la persona propietaria de una empresa, la app no te deja borrar tu cuenta mientras la empresa exista. Escribe al soporte y te ayudamos a traspasarla o a borrarla.</p>
+</article>
 </div>
-<div class="card" lang="ca">
-<h1>Gestionalo · Esborrar el teu compte</h1>
-<p>Pots demanar l&#39;esborrament de dues maneres:</p>
-<ul><li>A l&#39;app: Perfil › Esborra el compte.</li><li>Escrivint des de qualsevol lloc a <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a>, amb el teu nom i la teva empresa.</li></ul>
-<h2>Què s&#39;esborra</h2>
-<ul><li>El teu compte: el teu accés a Gestionalo i el teu accés a l&#39;empresa.</li><li>Els aparells registrats amb el teu compte.</li><li>Els avisos que t&#39;havien arribat.</li></ul>
-<h2>Què es conserva</h2>
-<ul><li>Els torns i les sol·licituds que vas escriure segueixen a l&#39;empresa, perquè formen part del seu horari.</li><li>El registre de jornada (els teus fitxatges) es queda a l&#39;empresa: la llei l&#39;obliga a guardar-lo 4 anys.</li><li>Els informes de problemes que vas enviar (el missatge, les fotos i el contacte) es conserven, desvinculats del teu compte, per resoldre&#39;ls. Si vols que els esborrem, escriu al suport.</li></ul>
-<h2>Si ets propietària o propietari</h2>
-<p>Si ets la persona propietària d&#39;una empresa, l&#39;app no et deixa esborrar el compte mentre l&#39;empresa existeixi. Escriu al suport i t&#39;ajudem a traspassar-la o a esborrar-la.</p>
-</div>
-<footer>Gestionalo · Joan Alegre Alsina · Actualizada el 29/11/2026 · Actualitzada el 29/11/2026</footer>
 </main>
+<footer>Gestionalo · Joan Alegre Alsina · <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a></footer>
 </body>
 </html>

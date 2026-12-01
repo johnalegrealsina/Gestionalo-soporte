@@ -3,35 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gestionalo · Soporte / Suport</title>
-<style>body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.55 system-ui,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:1.5rem 1rem}
-.card{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1rem}
-h1{font-size:1.5rem;margin:0 0 .5rem}
-h2{font-size:1.1rem;margin:1.25rem 0 .25rem}
-p,li{color:#5B554D}
+<title>Gestionalo · Centro de ayuda</title>
+<link rel="icon" href="favicon.png">
+<style>*{box-sizing:border-box}
+body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.6 system-ui,sans-serif}
 a{color:#3D8424}
-nav{margin-bottom:1rem}
-footer{color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA;padding-top:.75rem}</style>
+header{background:#FFFFFF;border-bottom:1px solid #E6E1DA}
+.bar{max-width:64rem;margin:0 auto;padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:#1F1B16;font-weight:600}
+.brand img{border-radius:6px}
+.brand span{color:#5B554D;font-weight:400}
+.langs{display:flex;gap:.75rem}
+.langs [aria-current]{font-weight:600;color:#1F1B16}
+main{max-width:64rem;margin:0 auto;padding:2rem 1rem}
+.home{text-align:center;margin-bottom:2rem}
+.home p{color:#5B554D;max-width:42rem;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.card{display:block;background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem;text-decoration:none;color:#1F1B16}
+.card:hover{border-color:#3D8424}
+.card svg{color:#3D8424;display:block;margin-bottom:.5rem}
+.card strong{display:block}
+.card span{color:#5B554D;font-size:.9rem}
+.layout{display:grid;grid-template-columns:14rem 1fr;gap:2rem;align-items:start}
+.side{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem}
+.side .group{font-weight:600;font-size:.8rem;text-transform:uppercase;color:#5B554D;margin:.5rem .5rem .25rem}
+.side a{display:block;padding:.35rem .5rem;border-radius:8px;text-decoration:none;color:#1F1B16}
+.side a[aria-current]{background:#E6F2DF;color:#245214;font-weight:600}
+article{max-width:42rem;min-width:0}
+.crumbs{font-size:.875rem;color:#5B554D;margin-bottom:.5rem}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:1.75rem 0 .25rem}
+.updated{color:#5B554D;margin:0 0 1rem}
+.toc{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem 1rem;margin:1rem 0}
+.toc strong{display:block}
+.toc ol{margin:.25rem 0 0;padding-left:1.25rem}
+article p,article li{color:#5B554D}
+footer{max-width:64rem;margin:0 auto;padding:1rem;color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA}
+@media (max-width: 720px){.layout{grid-template-columns:1fr;gap:1rem}.side{order:2}}</style>
 </head>
 <body>
+<header>
+<div class="bar">
+<a class="brand" href="index.html"><img src="logo.png" alt="" width="28" height="28">Gestionalo <span>Centro de ayuda</span></a>
+<div class="langs">
+<span aria-current="true">Castellano</span>
+<a href="suport.html" hreflang="ca" lang="ca">Català</a>
+</div>
+</div>
+</header>
 <main>
-<nav><a href="index.html">Soporte / Suport</a></nav>
-<div class="card">
-<h1>Gestionalo · Soporte</h1>
+<div class="home">
+<h1>¿En qué podemos ayudarte?</h1>
 <p>Gestionalo es la app con la que tu empresa te enseña el horario, los cambios de turno, las vacaciones y los avisos, y con la que fichas.</p>
-<p>Si tienes un problema con la app o una duda sobre tus datos, escríbenos a <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a>. Dinos tu nombre, tu empresa y qué ha pasado. Desde la app también puedes usar Perfil › Reportar un problema.</p>
-<p><a href="privacidad.html">Política de privacidad</a> · <a href="borrar-cuenta.html">Cómo borrar tu cuenta</a></p>
-<p>Titular: Joan Alegre Alsina, NIF 23929391F, Carrer de Modolell, 11, 08021 Barcelona.</p>
 </div>
-<div class="card" lang="ca">
-<h1>Gestionalo · Suport</h1>
-<p>Gestionalo és l&#39;app amb què la teva empresa et mostra l&#39;horari, els canvis de torn, les vacances i els avisos, i amb què fitxes.</p>
-<p>Si tens un problema amb l&#39;app o un dubte sobre les teves dades, escriu-nos a <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a>. Digues-nos el teu nom, la teva empresa i què ha passat. Des de l&#39;app també pots fer servir Perfil › Informar d’un problema.</p>
-<p><a href="privacitat.html">Política de privacitat</a> · <a href="borrar-cuenta.html">Com esborrar el teu compte</a></p>
-<p>Titular: Joan Alegre Alsina, NIF 23929391F, Carrer de Modolell, 11, 08021 Barcelona.</p>
+<div class="cards">
+<a class="card" href="contacto.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><strong>Contactar</strong><span>Escríbenos si tienes un problema o una duda.</span></a>
+<a class="card" href="borrar-cuenta.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 5l5 5M22 5l-5 5"/></svg><strong>Borrar tu cuenta</strong><span>Cómo hacerlo y qué se conserva.</span></a>
+<a class="card" href="privacidad.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><strong>Política de privacidad</strong><span>Qué datos tratamos y para qué.</span></a>
+<a class="card" href="terminos.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg><strong>Términos de uso</strong><span>Las condiciones para usar la app.</span></a>
+<a class="card" href="aviso-legal.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0L5 7z"/><path d="M19 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg><strong>Aviso legal</strong><span>Quién es el titular de Gestionalo.</span></a>
 </div>
-<footer>Gestionalo · Joan Alegre Alsina · Actualizada el 29/11/2026 · Actualitzada el 29/11/2026</footer>
 </main>
+<footer>Gestionalo · Joan Alegre Alsina · <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a></footer>
 </body>
 </html>

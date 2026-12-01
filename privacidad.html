@@ -4,40 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gestionalo · Política de privacidad</title>
-<style>body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.55 system-ui,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:1.5rem 1rem}
-.card{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1rem}
-h1{font-size:1.5rem;margin:0 0 .5rem}
-h2{font-size:1.1rem;margin:1.25rem 0 .25rem}
-p,li{color:#5B554D}
+<link rel="icon" href="favicon.png">
+<style>*{box-sizing:border-box}
+body{margin:0;background:#F6F4F0;color:#1F1B16;font:16px/1.6 system-ui,sans-serif}
 a{color:#3D8424}
-nav{margin-bottom:1rem}
-footer{color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA;padding-top:.75rem}</style>
+header{background:#FFFFFF;border-bottom:1px solid #E6E1DA}
+.bar{max-width:64rem;margin:0 auto;padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:#1F1B16;font-weight:600}
+.brand img{border-radius:6px}
+.brand span{color:#5B554D;font-weight:400}
+.langs{display:flex;gap:.75rem}
+.langs [aria-current]{font-weight:600;color:#1F1B16}
+main{max-width:64rem;margin:0 auto;padding:2rem 1rem}
+.home{text-align:center;margin-bottom:2rem}
+.home p{color:#5B554D;max-width:42rem;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.card{display:block;background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:1.25rem;text-decoration:none;color:#1F1B16}
+.card:hover{border-color:#3D8424}
+.card svg{color:#3D8424;display:block;margin-bottom:.5rem}
+.card strong{display:block}
+.card span{color:#5B554D;font-size:.9rem}
+.layout{display:grid;grid-template-columns:14rem 1fr;gap:2rem;align-items:start}
+.side{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem}
+.side .group{font-weight:600;font-size:.8rem;text-transform:uppercase;color:#5B554D;margin:.5rem .5rem .25rem}
+.side a{display:block;padding:.35rem .5rem;border-radius:8px;text-decoration:none;color:#1F1B16}
+.side a[aria-current]{background:#E6F2DF;color:#245214;font-weight:600}
+article{max-width:42rem;min-width:0}
+.crumbs{font-size:.875rem;color:#5B554D;margin-bottom:.5rem}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:1.75rem 0 .25rem}
+.updated{color:#5B554D;margin:0 0 1rem}
+.toc{background:#FFFFFF;border:1px solid #E6E1DA;border-radius:12px;padding:.75rem 1rem;margin:1rem 0}
+.toc strong{display:block}
+.toc ol{margin:.25rem 0 0;padding-left:1.25rem}
+article p,article li{color:#5B554D}
+footer{max-width:64rem;margin:0 auto;padding:1rem;color:#5B554D;font-size:.875rem;border-top:1px solid #E6E1DA}
+@media (max-width: 720px){.layout{grid-template-columns:1fr;gap:1rem}.side{order:2}}</style>
 </head>
 <body>
-<main>
-<nav><a href="index.html">Soporte</a> · <a href="privacitat.html">Català</a></nav>
-<div class="card">
-<h1>Gestionalo · Política de privacidad</h1>
-<p>Actualizada el 29/11/2026</p>
-<h2>Quién es el responsable</h2>
-<p>La responsable de tus datos es la empresa para la que trabajas, la que te invita a Gestionalo. El titular de Gestionalo es el encargado del tratamiento: trata los datos por cuenta de la empresa y siguiendo sus instrucciones. Titular: Joan Alegre Alsina, NIF 23929391F, Carrer de Modolell, 11, 08021 Barcelona, correo gestionalo.soporte@gmail.com.</p>
-<h2>Qué datos tratamos</h2>
-<p>Tu nombre y apellidos y el idioma de la app. Tu número de acceso y tu contraseña, que se guarda transformada en el móvil y en la nube, de forma que nadie la puede leer. La dirección IP desde la que entras o reportas un problema, para limitar los intentos. Los turnos, vacaciones, bajas y ausencias que te asigna la empresa, las solicitudes que envías (cambios e intercambios de turno, vacaciones) y los avisos de tus encargados, que pueden llevar una foto. La versión de la app, el modelo del teléfono, su sistema y la fecha y hora de su última conexión. Si la app se bloquea por fallar la contraseña de desbloqueo, se avisa a tus encargados. Si lo permites, el identificador de tu teléfono para mandarte avisos. El DNI o NIE y el número de afiliación a la Seguridad Social (NAF) que dé la empresa, y tus fichajes: la entrada, las pausas y la salida, con la hora, la forma de fichar y, si das permiso de ubicación, la posición del teléfono en el momento de cada fichaje. La ubicación se toma solo en el momento de fichar, con el permiso «mientras se usa la app», y queda en el registro de jornada con la hora y la distancia a la tienda. Al fichar la entrada o la salida, la etiqueta NFC de la tienda prueba que fichas allí: el móvil lee un código de la etiqueta y la nube lo comprueba. Sin etiqueta, o si el teléfono no tiene NFC, puedes fichar solo con la ubicación, y el fichaje queda marcado como incidencia. La pausa y la vuelta se fichan con la ubicación y sin etiqueta. Si eres la propiedad y das de alta una etiqueta (cuando la tienda aún no tiene ubicación) o pulsas «Fijar aquí», la ubicación de tu móvil se guarda como la de la tienda. Si reportas un problema, el mensaje, las fotos que adjuntes y, si lo escribes, un correo o teléfono de contacto.</p>
-<h2>Para qué</h2>
-<p>Para que veas tu horario, te enteres de los cambios, hables con tus encargados sobre turnos y vacaciones, fiches y la empresa lleve el registro de jornada. La etiqueta y la ubicación, para comprobar que fichas en la tienda: si falta la etiqueta o la ubicación, o fichas lejos de la tienda, el fichaje queda marcado como incidencia y se avisa a tus encargados. La ubicación de la tienda, para medir esa distancia. Los reportes de problemas, para resolverlos. No usamos tus datos para publicidad ni los vendemos.</p>
-<h2>Por qué podemos hacerlo</h2>
-<p>Porque hace falta para tu relación laboral con la empresa (artículo 6.1.b del RGPD). Los avisos los recibes solo si das permiso, y puedes quitarlo cuando quieras en los ajustes del teléfono; lo mismo con la ubicación. Los fichajes, el DNI o NIE y el NAF, porque la ley obliga a la empresa a llevar el registro de jornada (artículo 6.1.c del RGPD y artículo 34.9 del Estatuto de los Trabajadores).</p>
-<h2>Dónde se guardan y quién los ve</h2>
-<p>En servidores de Supabase en la Unión Europea (Irlanda). Ven tus datos las personas de tu empresa que los necesitan según su papel (la propiedad y tus encargados); tus compañeros de tienda ven tu nombre en el horario. El DNI o NIE y el NAF solo los ven la propiedad y tú (y el soporte de Gestionalo cuando la empresa le pide ayuda), y salen en el registro de jornada que se entrega a la Inspección de Trabajo. Gestionalo hace cada día una copia de seguridad de todos los datos de la empresa, DNI o NIE, NAF y fichajes incluidos, en los mismos servidores; se guarda 30 días, solo la puede abrir el titular de Gestionalo y solo se usa para restaurar los datos si se pierden. Lo que se borra desaparece también de las copias cuando caducan.</p>
-<h2>Quién más recibe datos</h2>
-<p>Expo, Apple y Google, para los avisos: Expo recibe el identificador de tu teléfono, el título y el texto de cada aviso y unos identificadores internos para abrir la pantalla que toca, y lo entrega a través de Apple (iPhone) o Google (Android). Resend, para los reportes de problemas: recibe el mensaje, las fotos que adjuntes, el contacto que escribas, el idioma y la pantalla de la app, los datos técnicos del teléfono, el nombre de tu empresa y el identificador de tu cuenta, y lo manda por correo al soporte. Estas empresas pueden tratar los datos fuera de la Unión Europea, en Estados Unidos; esas transferencias están amparadas por las cláusulas contractuales tipo de la Comisión Europea o por el Marco de Privacidad de Datos UE-EE. UU.</p>
-<h2>Cuánto tiempo</h2>
-<p>Mientras tengas cuenta. Si la borras desde Perfil › Borrar cuenta, se borra tu cuenta; tus turnos, tus solicitudes y el registro de jornada siguen en la empresa. Cuando la empresa deja de usar Gestionalo, sus datos se borran a los 90 días, y de las copias de seguridad diarias cuando caducan (30 días); antes puede descargarlos, también el registro de jornada en PDF. Conservar el registro de jornada 4 años, como pide la ley, es obligación de la empresa.</p>
-<h2>Tus derechos</h2>
-<p>Puedes pedir ver, corregir o borrar tus datos, oponerte a que se usen, limitar su uso o llevártelos. Como la responsable es la empresa, estos derechos se ejercen ante ella; también puedes pedirlo escribiendo a gestionalo.soporte@gmail.com, y lo trasladamos a la empresa. Siempre puedes reclamar ante la Agencia Española de Protección de Datos (AEPD, aepd.es).</p>
+<header>
+<div class="bar">
+<a class="brand" href="index.html"><img src="logo.png" alt="" width="28" height="28">Gestionalo <span>Centro de ayuda</span></a>
+<div class="langs">
+<span aria-current="true">Castellano</span>
+<a href="privacitat.html" hreflang="ca" lang="ca">Català</a>
 </div>
-<footer>Gestionalo · Joan Alegre Alsina · Actualizada el 29/11/2026</footer>
+</div>
+</header>
+<main>
+<div class="layout">
+<nav class="side">
+<p class="group">Ayuda</p>
+<a href="contacto.html">Contactar</a>
+<a href="borrar-cuenta.html">Borrar tu cuenta</a>
+<p class="group">Legal</p>
+<a href="privacidad.html" aria-current="page">Política de privacidad</a>
+<a href="terminos.html">Términos de uso</a>
+<a href="aviso-legal.html">Aviso legal</a>
+</nav>
+<article>
+<div class="crumbs"><a href="index.html">Inicio</a> › Legal › Política de privacidad</div>
+<h1>Política de privacidad</h1>
+<p class="updated">Actualizada el 29/11/2026</p>
+<div class="toc"><strong>En esta página</strong><ol><li><a href="#s1">Quién es el responsable</a></li><li><a href="#s2">Qué datos tratamos</a></li><li><a href="#s3">Para qué</a></li><li><a href="#s4">Por qué podemos hacerlo</a></li><li><a href="#s5">Dónde se guardan y quién los ve</a></li><li><a href="#s6">Quién más recibe datos</a></li><li><a href="#s7">Cuánto tiempo</a></li><li><a href="#s8">Tus derechos</a></li></ol></div>
+<h2 id="s1">Quién es el responsable</h2>
+<p>La responsable de tus datos es la empresa para la que trabajas, la que te invita a Gestionalo. El titular de Gestionalo es el encargado del tratamiento: trata los datos por cuenta de la empresa y siguiendo sus instrucciones. Titular: Joan Alegre Alsina, NIF 23929391F, Carrer de Modolell, 11, 08021 Barcelona, correo gestionalo.soporte@gmail.com.</p>
+<h2 id="s2">Qué datos tratamos</h2>
+<p>Tu nombre y apellidos y el idioma de la app. Tu número de acceso y tu contraseña, que se guarda transformada en el móvil y en la nube, de forma que nadie la puede leer. La dirección IP desde la que entras o reportas un problema, para limitar los intentos. Los turnos, vacaciones, bajas y ausencias que te asigna la empresa, las solicitudes que envías (cambios e intercambios de turno, vacaciones) y los avisos de tus encargados, que pueden llevar una foto. La versión de la app, el modelo del teléfono, su sistema y la fecha y hora de su última conexión. Si la app se bloquea por fallar la contraseña de desbloqueo, se avisa a tus encargados. Si lo permites, el identificador de tu teléfono para mandarte avisos. El DNI o NIE y el número de afiliación a la Seguridad Social (NAF) que dé la empresa, y tus fichajes: la entrada, las pausas y la salida, con la hora, la forma de fichar y, si das permiso de ubicación, la posición del teléfono en el momento de cada fichaje. La ubicación se toma solo en el momento de fichar, con el permiso «mientras se usa la app», y queda en el registro de jornada con la hora y la distancia a la tienda. Al fichar la entrada o la salida, la etiqueta NFC de la tienda prueba que fichas allí: el móvil lee un código de la etiqueta y la nube lo comprueba. Sin etiqueta, o si el teléfono no tiene NFC, puedes fichar solo con la ubicación, y el fichaje queda marcado como incidencia. La pausa y la vuelta se fichan con la ubicación y sin etiqueta. Si eres la propiedad y das de alta una etiqueta (cuando la tienda aún no tiene ubicación) o pulsas «Fijar aquí», la ubicación de tu móvil se guarda como la de la tienda. Si reportas un problema, el mensaje, las fotos que adjuntes y, si lo escribes, un correo o teléfono de contacto.</p>
+<h2 id="s3">Para qué</h2>
+<p>Para que veas tu horario, te enteres de los cambios, hables con tus encargados sobre turnos y vacaciones, fiches y la empresa lleve el registro de jornada. La etiqueta y la ubicación, para comprobar que fichas en la tienda: si falta la etiqueta o la ubicación, o fichas lejos de la tienda, el fichaje queda marcado como incidencia y se avisa a tus encargados. La ubicación de la tienda, para medir esa distancia. Los reportes de problemas, para resolverlos. No usamos tus datos para publicidad ni los vendemos.</p>
+<h2 id="s4">Por qué podemos hacerlo</h2>
+<p>Porque hace falta para tu relación laboral con la empresa (artículo 6.1.b del RGPD). Los avisos los recibes solo si das permiso, y puedes quitarlo cuando quieras en los ajustes del teléfono; lo mismo con la ubicación. Los fichajes, el DNI o NIE y el NAF, porque la ley obliga a la empresa a llevar el registro de jornada (artículo 6.1.c del RGPD y artículo 34.9 del Estatuto de los Trabajadores).</p>
+<h2 id="s5">Dónde se guardan y quién los ve</h2>
+<p>En servidores de Supabase en la Unión Europea (Irlanda). Ven tus datos las personas de tu empresa que los necesitan según su papel (la propiedad y tus encargados); tus compañeros de tienda ven tu nombre en el horario. El DNI o NIE y el NAF solo los ven la propiedad y tú (y el soporte de Gestionalo cuando la empresa le pide ayuda), y salen en el registro de jornada que se entrega a la Inspección de Trabajo. Gestionalo hace cada día una copia de seguridad de todos los datos de la empresa, DNI o NIE, NAF y fichajes incluidos, en los mismos servidores; se guarda 30 días, solo la puede abrir el titular de Gestionalo y solo se usa para restaurar los datos si se pierden. Lo que se borra desaparece también de las copias cuando caducan.</p>
+<h2 id="s6">Quién más recibe datos</h2>
+<p>Expo, Apple y Google, para los avisos: Expo recibe el identificador de tu teléfono, el título y el texto de cada aviso y unos identificadores internos para abrir la pantalla que toca, y lo entrega a través de Apple (iPhone) o Google (Android). Resend, para los reportes de problemas: recibe el mensaje, las fotos que adjuntes, el contacto que escribas, el idioma y la pantalla de la app, los datos técnicos del teléfono, el nombre de tu empresa y el identificador de tu cuenta, y lo manda por correo al soporte. Estas empresas pueden tratar los datos fuera de la Unión Europea, en Estados Unidos; esas transferencias están amparadas por las cláusulas contractuales tipo de la Comisión Europea o por el Marco de Privacidad de Datos UE-EE. UU.</p>
+<h2 id="s7">Cuánto tiempo</h2>
+<p>Mientras tengas cuenta. Si la borras desde Perfil › Borrar cuenta, se borra tu cuenta; tus turnos, tus solicitudes y el registro de jornada siguen en la empresa. Cuando la empresa deja de usar Gestionalo, sus datos se borran a los 90 días, y de las copias de seguridad diarias cuando caducan (30 días); antes puede descargarlos, también el registro de jornada en PDF. Conservar el registro de jornada 4 años, como pide la ley, es obligación de la empresa.</p>
+<h2 id="s8">Tus derechos</h2>
+<p>Puedes pedir ver, corregir o borrar tus datos, oponerte a que se usen, limitar su uso o llevártelos. Como la responsable es la empresa, estos derechos se ejercen ante ella; también puedes pedirlo escribiendo a gestionalo.soporte@gmail.com, y lo trasladamos a la empresa. Siempre puedes reclamar ante la Agencia Española de Protección de Datos (AEPD, aepd.es).</p>
+</article>
+</div>
 </main>
+<footer>Gestionalo · Joan Alegre Alsina · <a href="mailto:gestionalo.soporte@gmail.com">gestionalo.soporte@gmail.com</a> · Actualizada el 29/11/2026</footer>
 </body>
 </html>
